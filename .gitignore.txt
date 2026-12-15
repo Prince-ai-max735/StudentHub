@@ -1,3 +1,0 @@
-node_moudle/
-StudentHub.db
-.env
