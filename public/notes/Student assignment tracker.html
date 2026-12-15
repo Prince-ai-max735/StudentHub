@@ -1,0 +1,608 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudentHub - Performance Tracker</title>
+ <link 
+        rel="icon" 
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 
+100'%3E%3Ctext y='.9em' font-size='90'%3E
+🎓
+%3C/text%3E%3C/svg%3E"  >
+    
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+.performance-page {
+    font-family: Arial, sans-serif;
+    color: #241044;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.performance-page h1 {
+    margin-bottom: 8px;
+}
+
+.performance-muted {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.performance-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.performance-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    border: 1px solid #eee;
+}
+
+.performance-card h2 {
+    font-size: 27px;
+    margin: 10px 0 5px;
+    color: #6529a3;
+}
+
+.performance-card p {
+    color: #777;
+    margin: 0;
+    font-size: 13px;
+}
+
+.performance-panel {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    margin-top: 22px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    border: 1px solid #eee;
+}
+
+.performance-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.performance-form input,
+.performance-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.performance-form input:focus,
+.performance-form select:focus {
+    border-color: #8b5cf6;
+}
+
+.performance-btn {
+    background: linear-gradient(135deg, #51218a, #8b5cf6);
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+.performance-btn:hover {
+    opacity: 0.9;
+}
+
+.performance-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 20px;
+}
+
+.performance-bar-bg {
+    height: 11px;
+    background: #eee5f8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.performance-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #51218a, #a78bfa);
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+.performance-subject {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.performance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.performance-table th,
+.performance-table td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.performance-table th {
+    background: #f7f1ff;
+}
+
+.performance-delete {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.back {
+    color: white;
+    text-decoration: none;
+    background: #ffffff20;
+    padding: 11px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.performance-result {
+    font-weight: bold;
+    color: #6529a3;
+}
+
+.performance-message {
+    color: #777;
+    padding: 15px 0;
+}
+
+.performance-table-wrap {
+    overflow-x: auto;
+}
+
+@media(max-width: 700px) {
+    .performance-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .performance-form {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-page {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body style="background-color:lightblue;">
+  <button onclick="history.back()" class="back">← Dashboard</button>
+<div class="performance-page">
+
+    <h1>📊 Student Performance</h1>
+    <p class="performance-muted">
+        Monitor your academic progress and achieve more.
+    </p>
+
+    <!-- Statistics -->
+
+    <div class="performance-stats">
+
+        <div class="performance-card">
+            <p>Average Score</p>
+            <h2 id="averageScore">0%</h2>
+        </div>
+
+        <div class="performance-card">
+            <p>Highest Score</p>
+            <h2 id="highestScore">0%</h2>
+        </div>
+
+        <div class="performance-card">
+            <p>Assessments</p>
+            <h2 id="totalAssessments">0</h2>
+        </div>
+
+        <div class="performance-card">
+            <p>Performance Level</p>
+            <h2 id="performanceLevel">--</h2>
+        </div>
+
+    </div>
+
+    <!-- Add Results -->
+
+    <div class="performance-panel">
+
+        <h2>Add Assessment Result</h2>
+
+        <form id="performanceForm" class="performance-form">
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject e.g Mathematics"
+                required
+            >
+
+            <select id="assessmentType" required>
+                <option value="">Select assessment</option>
+                <option value="Test">Test</option>
+                <option value="Assignment">Assignment</option>
+                <option value="Mid-term Exam">Mid-term Exam</option>
+                <option value="Examination">Examination</option>
+                <option value="Quiz">Quiz</option>
+            </select>
+
+            <input
+                type="number"
+                id="score"
+                placeholder="Score obtained"
+                min="0"
+                step="any"
+                required
+            >
+
+            <input
+                type="number"
+                id="totalScore"
+                placeholder="Total possible score"
+                min="0.01"
+                step="any"
+                required
+            >
+
+            <input
+                type="date"
+                id="assessmentDate"
+                required
+            >
+
+            <button class="performance-btn" type="submit">
+                + Add Result
+            </button>
+
+        </form>
+
+        <p id="performanceMessage" class="performance-message"></p>
+
+    </div>
+
+    <!-- Subject Performance -->
+
+    <div class="performance-panel">
+
+        <h2>Subject Performance</h2>
+
+        <div id="subjectChart" class="performance-chart">
+            <p class="performance-message">
+                Your subject performance will appear here.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Performance History -->
+
+    <div class="performance-panel">
+
+        <h2>Assessment History</h2>
+
+        <div class="performance-table-wrap">
+
+            <table class="performance-table">
+
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Assessment</th>
+                        <th>Score</th>
+                        <th>Percentage</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="performanceHistory">
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p id="emptyHistory" class="performance-message">
+            No assessment results yet.
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+// Load saved results
+let performanceResults = JSON.parse(
+    localStorage.getItem("studentHubPerformance") || "[]"
+);
+
+// Set today's date
+document.getElementById("assessmentDate").value =
+    new Date().toISOString().split("T")[0];
+
+
+// Save results
+function savePerformance() {
+
+    localStorage.setItem(
+        "studentHubPerformance",
+        JSON.stringify(performanceResults)
+    );
+
+}
+
+
+// Add new assessment
+document.getElementById("performanceForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const subject = document.getElementById("subject").value.trim();
+    const type = document.getElementById("assessmentType").value;
+    const score = Number(document.getElementById("score").value);
+    const total = Number(document.getElementById("totalScore").value);
+    const date = document.getElementById("assessmentDate").value;
+
+    if (!subject || !type || !date ||
+        !Number.isFinite(score) ||
+        !Number.isFinite(total) ||
+        total <= 0 || score < 0 || score > total) {
+
+        document.getElementById("performanceMessage")
+        .textContent = "Please enter valid scores. Your score cannot exceed the total.";
+
+        return;
+    }
+
+    const percentage = (score / total) * 100;
+
+    const result = {
+        id: Date.now().toString() + Math.random().toString(36).slice(2),
+        subject,
+        type,
+        score,
+        total,
+        percentage,
+        date
+    };
+
+    performanceResults.push(result);
+
+    savePerformance();
+
+    this.reset();
+
+    document.getElementById("assessmentDate").value =
+        new Date().toISOString().split("T")[0];
+
+    document.getElementById("performanceMessage")
+    .textContent = "Result added successfully!";
+
+    displayPerformance();
+
+});
+
+
+// Calculate statistics
+function calculateStatistics() {
+
+    const total = performanceResults.length;
+
+    const average = total
+        ? performanceResults.reduce((sum, item) =>
+            sum + item.percentage, 0) / total
+        : 0;
+
+    const highest = total
+        ? Math.max(...performanceResults.map(item => item.percentage))
+        : 0;
+
+    let level = "--";
+
+    if (total) {
+        if (average >= 70) level = "Excellent";
+        else if (average >= 60) level = "Very Good";
+        else if (average >= 50) level = "Good";
+        else if (average >= 40) level = "Fair";
+        else level = "Needs Work";
+    }
+
+    document.getElementById("averageScore").textContent =
+        average.toFixed(1) + "%";
+
+    document.getElementById("highestScore").textContent =
+        highest.toFixed(1) + "%";
+
+    document.getElementById("totalAssessments").textContent = total;
+
+    document.getElementById("performanceLevel").textContent = level;
+
+}
+
+
+// Display subject chart
+function displayChart() {
+
+    const chart = document.getElementById("subjectChart");
+
+    const subjects = {};
+
+    performanceResults.forEach(item => {
+
+        const key = item.subject.trim().toLowerCase();
+
+        if (!subjects[key]) {
+            subjects[key] = {
+                name: item.subject,
+                scores: []
+            };
+        }
+
+        subjects[key].scores.push(item.percentage);
+
+    });
+
+    const subjectList = Object.values(subjects);
+
+    if (!subjectList.length) {
+        chart.innerHTML =
+            '<p class="performance-message">Your subject performance will appear here.</p>';
+        return;
+    }
+
+    chart.innerHTML = subjectList.map(item => {
+
+        const average = item.scores.reduce((a,b) => a+b, 0)
+            / item.scores.length;
+
+        const width = Math.min(100, Math.max(0, average));
+
+        return `
+            <div>
+                <div class="performance-subject">
+                    <strong>${escapeHTML(item.name)}</strong>
+                    <span>${average.toFixed(1)}%</span>
+                </div>
+
+                <div class="performance-bar-bg">
+                    <div class="performance-bar"
+                         style="width:${width}%">
+                    </div>
+                </div>
+            </div>
+        `;
+
+    }).join("");
+
+}
+
+
+// Safely display text
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+
+// Display assessment history
+function displayHistory() {
+
+    const history = document.getElementById("performanceHistory");
+    const empty = document.getElementById("emptyHistory");
+
+    if (!performanceResults.length) {
+        history.innerHTML = "";
+        empty.style.display = "block";
+        return;
+    }
+
+    empty.style.display = "none";
+
+    const sorted = [...performanceResults].sort(
+        (a,b) => b.date.localeCompare(a.date)
+    );
+
+    history.innerHTML = sorted.map(item => `
+
+        <tr>
+            <td>${escapeHTML(item.subject)}</td>
+
+            <td>${escapeHTML(item.type)}</td>
+
+            <td>${item.score} / ${item.total}</td>
+
+            <td class="performance-result">
+                ${item.percentage.toFixed(1)}%
+            </td>
+
+            <td>${escapeHTML(item.date)}</td>
+
+            <td>
+                <button
+                    class="performance-delete"
+                    onclick="deleteResult('${item.id}')">
+                    Delete
+                </button>
+            </td>
+        </tr>
+
+    `).join("");
+
+}
+
+
+// Delete a result
+function deleteResult(id) {
+
+    if (!confirm("Are you sure you want to delete this result?")) {
+        return;
+    }
+
+    performanceResults = performanceResults.filter(
+        item => item.id !== id
+    );
+
+    savePerformance();
+    displayPerformance();
+
+}
+
+
+// Refresh everything
+function displayPerformance() {
+
+    calculateStatistics();
+    displayChart();
+    displayHistory();
+
+}
+
+
+// Start
+displayPerformance();
+
+</script>
+
+</body>
+</html>

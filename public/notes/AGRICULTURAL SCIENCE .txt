@@ -1,0 +1,1529 @@
+AGRICULTURAL SCIENCE 
+JSS3      2026/2027 
+ 
+FIRST TERM 
+ 
+Week Topic Content / Sub-Topics 
+1 Revision & Agriculture in the National 
+Economy  
+• Welcome test / Diagnostic assessment  
+• Roles of agriculture in national development (food, 
+raw materials, employment, foreign exchange)  
+• Contribution to GDP  
+2 Soil Science I (Definition, 
+Components, and Formation)  
+• Definition and components of soil (Air, Water, 
+Mineral matter, Organic matter, Living organisms)  
+• Soil formation processes and rock types (Igneous, 
+Sedimentary, Metamorphic)  
+• Characteristics of rocks  
+3 Soil Science II (Fertility, Conservation) 
+& Land Tenure Systems  
+• Plant nutrients: Macro vs. Micro nutrients  
+• Methods of soil fertility maintenance and 
+conservation methods  
+• Land tenure systems in Nigeria (Communal, 
+Inheritance, Leasehold, Land Use Act of 1978)  
+4 Forestry, Environment & Institutional 
+Support  
+• Forest resources and uses  
+• Environmental effects of forests, deforestation, and 
+protection  
+• Roles of Government and Non-Governmental 
+Organizations (NGOs) in agricultural development  
+5 Pre-Planting Operations & Implements  
+• Definition of cultural practices  
+• Pre-planting activities (Site selection, clearing, 
+tillage—ploughing, harrowing, ridging)  
+• Tools and implements used for pre-planting  
+6 Crop Management Fieldwork  
+• Planting operations: Seed selection, planting depth, 
+intra/inter-spacing  
+ 
+ 
+• Post-planting operations: Thinning, supplying, 
+weeding, mulching, fertilizer application  
+• Harvesting, processing (e.g., cassava processing), 
+and storage  
+7 MID-TERM BREAK  Mid-Term Break & Review 
+8 Animal Feeds & Feeding Management  
+• Feed types (Concentrates, roughages, succulents, 
+supplements)  
+• Factors to consider before deciding animal feeds 
+(Age, physiological status, purpose of rearing)  
+• Feeding equipment and tools  
+9 Animal Pests & Disease Principles  • Concept of pest and disease in farm animals  
+• Causes of diseases in livestock  
+Content / Sub-Topics 
+16 
+Week 
+Topic 
+• Ectoparasites and endoparasites (Ticks, lice, 
+tapeworms, liver flukes)  
+• General prevention and control measures  
+10 
+• Fungal diseases (Ringworm, Aspergillosis): 
+Symptoms, effects, control  
+Fungal, Bacterial, Viral & Protozoan 
+Animal Diseases  
+• Bacterial diseases (Anthrax, Mastitis): Transmission, 
+symptoms  
+• Viral & Protozoan diseases (Newcastle, 
+Trypanosomiasis, Coccidiosis)  
+11-13 
+REVISION & EXAMINATIONS 
+Revision & First Term Examinations 
+Week 1 
+REVISION & AGRICULTURE IN THE NATIONAL ECONOMY 
+TEST / DIAGNOSTIC ASSESSMENT 
+1. What do you understand by the word "agriculture"? 
+2. Name three products you eat or use today that came from agriculture. 
+3. Do you think agriculture provides jobs? Give one example of an agriculture-related job. 
+4. What is "foreign exchange"? Have you heard this term before? 
+5. What does "GDP" stand for? Have you seen or heard this word in the news? 
+6. True or False: Agriculture only means planting crops on a farm. 
+7. Name one raw material a factory needs that comes from a farm. 
+Answers 
+1. Agriculture is the practice of cultivating crops and rearing animals (livestock, fishery, forestry) for food, 
+income, and raw materials. 
+2. Examples: rice, garri (cassava), meat, eggs, milk, cotton clothing, palm oil, sugar. 
+3. Yes — examples: farmer, fisherman, veterinary doctor, agric extension officer, food processor, transporter 
+of farm goods. 
+4. Foreign exchange is money earned from selling goods (like cocoa or rubber) to other countries; it is usually 
+in foreign currency such as US Dollars. 
+5. GDP = Gross Domestic Product — the total value of all goods and services produced in a country within a 
+year. 
+6. False — agriculture also includes livestock rearing, fishing (fishery), and forestry, not just crop farming. 
+7. Examples: cotton (for textiles), cocoa (for chocolate), rubber (for tyres), palm oil (for soap/cooking oil). 
+ROLES OF AGRICULTURE IN NATIONAL DEVELOPMENT 
+Agriculture is the backbone of many developing economies, including Nigeria. Its major roles include: 
+a) Provision of Food 
+• Agriculture is the primary source of food for the population — crops (yam, rice, maize, cassava), livestock 
+(meat, milk, eggs), and fish. 
+• It ensures food security, reducing the need to import food from other countries. 
+• A well-fed population is healthier and more productive, which supports national development. 
+b) Provision of Raw Materials 
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+ FIRST TERM                   
+17 
+Agriculture supplies raw materials to agro-based industries. 
+Examples:  
+Raw Material Industry / Product 
+Cotton 
+Cocoa 
+Textile (clothing) 
+Chocolate/beverage industry 
+Palm oil/kernel Soap, cooking oil 
+Rubber (latex) Tyres, footwear 
+Sugar cane 
+Sugar/confectionery 
+Hides and skin Leather industry 
+Wood 
+Furniture, paper 
+c) Employment Generation 
+• Agriculture employs a large percentage of the working population, especially in rural areas. 
+• It creates jobs directly (farmers, fishermen, herdsmen) and indirectly (transporters, traders, agro-processors, 
+equipment sellers, agricultural scientists/extension officers). 
+• It reduces rural-urban migration and unemployment. 
+d) Source of Foreign Exchange 
+• Cash crops such as cocoa, rubber, groundnut, cotton, and palm produce are exported to other countries. 
+• The money earned (foreign exchange, e.g. US Dollars) is used to:  
+o Import machinery and technology 
+o Pay for goods not produced locally 
+o Strengthen the nation's currency and economy 
+e) Other Important Roles 
+• Source of government revenue: through taxes, export duties, and licensing on agricultural produce and 
+businesses. 
+• Provision of capital for industrialization: profits from agriculture can be reinvested in setting up factories 
+and industries. 
+• Market for industrial goods: farmers buy tools, fertilizers, and machinery, creating demand for industrial 
+products. 
+• Rural development: agriculture encourages infrastructure development (roads, storage facilities, 
+electricity) in rural areas. 
+• Improvement of standard of living: income from farming improves the welfare of farming families and 
+communities. 
+CONTRIBUTION OF AGRICULTURE TO GROSS DOMESTIC PRODUCT (GDP) 
+What is GDP? 
+Gross Domestic Product (GDP) is the total monetary value of all goods and services produced within a country in 
+a given year (usually measured quarterly or annually). 
+Agriculture's Contribution 
+1) Agriculture is one of the major sectors of the Nigerian economy, alongside industry (oil & manufacturing) 
+and services. 
+2) In Nigeria, agriculture has historically contributed a significant share of GDP — often around 20–25%, 
+making it one of the largest contributing sectors, especially important because it is not dependent on oil. 
+3) Sub-sectors that make up agriculture's GDP contribution:  
+a. 
+Crop production (the largest share — e.g., cassava, yam, rice, maize) 
+b. Livestock (cattle, poultry, goats, etc.) 
+c. 
+Fishery (fish farming and marine fishing) 
+d. Forestry (timber, wood products) 
+Why Agriculture's GDP Contribution Matters 
+1. It shows how much the sector adds to the wealth and productivity of the nation. 
+2. A strong agricultural GDP contribution means:  
+a. 
+Less dependence on a single sector (like crude oil) 
+b. More stable economic growth 
+c. 
+Greater capacity to feed the population and export surplus produce 
+3. Government and planners use GDP contribution data to decide how much support (subsidies, loans, 
+policies) each sector should receive. 
+Simple Illustration 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+18 
+If Nigeria's total GDP for a year is ₦100, and agriculture contributes ₦22 of that ₦100, we say agriculture 
+contributes about 22% to GDP. 
+Evaluation Questions 
+1. List and explain four roles of agriculture in national development. 
+2. Define GDP and explain how agriculture contributes to it. 
+Objective Questions 
+1. Agriculture contributes to national development mainly by providing food, raw materials, ______ and foreign 
+exchange. 
+A. Employment 
+B. Inflation 
+C. Urbanization 
+D. External debt 
+2. The branch of agriculture concerned with the rearing of animals is called 
+A. Agronomy 
+B. Animal husbandry 
+C. Horticulture 
+D. Forestry 
+3. Which of these is NOT a role of agriculture in national development? 
+A. Provision of food 
+B. Provision of employment 
+C. Increase in unemployment 
+D. Generation of foreign exchange 
+4. Agriculture contributes to the Gross Domestic Product (GDP) mainly through 
+A. Production and sale of crops and livestock 
+B. Importation of food items 
+C. Mining activities 
+D. Tourism 
+5. Raw materials supplied by agriculture to industries include all of the following EXCEPT 
+A. Cotton 
+B. Rubber 
+C. Crude oil 
+D. Cocoa 
+6. The exchange of goods and services between Nigeria and other countries using agricultural produce generates 
+A. Inflation 
+B. Foreign exchange 
+C. Unemployment 
+D. Poverty 
+7. Which sector employs the highest percentage of Nigeria's rural population? 
+A. Agriculture 
+B. Banking 
+C. Manufacturing 
+D. Tourism 
+8. GDP stands for 
+A. Gross Domestic Product 
+B. General Domestic Production 
+C. Gross Development Product 
+D. General Development Plan 
+9. Agriculture provides employment mainly through 
+A. Farming, processing, marketing and transportation of produce 
+B. Farming alone 
+C. Exportation alone 
+D. Importation alone 
+10. Agricultural produce used directly as food for man is referred to as 
+A. Raw materials 
+B. Food crops 
+C. Industrial crops 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+D. Cover crops 
+19 
+Week 2 
+SOIL SCIENCE I: DEFINITION, COMPONENTS, AND FORMATION 
+Definition of Soil 
+Soil is the loose, upper layer of the earth's crust in which plants grow. It is a mixture of weathered rock particles, 
+organic matter, water, air, and living organisms that supports plant life and forms the foundation for agriculture. 
+Soil is formed over a very long period of time through the breakdown (weathering) of rocks combined with the 
+decay of plant and animal matter. 
+Components of Soil 
+Soil is made up of five major components: 
+a) Mineral Matter (about 45%) 
+• Comes from the weathering (breakdown) of rocks. 
+• Made up of particles of different sizes: sand, silt, and clay. 
+• Provides the physical framework/structure of the soil and supplies some nutrients. 
+b) Organic Matter (about 5%) 
+• Made up of decayed and decaying remains of plants and animals (called humus). 
+• Improves soil fertility, water-holding capacity, and soil structure. 
+• Dark in colour and gives fertile soil its rich, dark appearance. 
+c) Water (about 25%) 
+• Found in the spaces (pores) between soil particles. 
+• Dissolves nutrients and makes them available to plant roots (this is called the soil solution). 
+• Needed for germination, nutrient transport, and plant growth. 
+d) Air (about 25%) 
+• Occupies the pore spaces not filled with water. 
+• Contains oxygen (needed for root respiration and for soil organisms) and other gases like nitrogen and 
+carbon dioxide. 
+• Well-aerated soil supports healthy root growth. 
+e) Living Organisms 
+• Includes earthworms, insects, bacteria, fungi, and other microorganisms. 
+• They help to:  
+o Break down organic matter into humus (decomposition) 
+o Improve aeration and drainage (e.g., earthworms create channels) 
+o Recycle nutrients back into the soil 
+o Some (like nitrogen-fixing bacteria) add nutrients directly to the soil 
+Soil Formation (Pedogenesis) 
+Soil formation is the gradual process by which rocks are broken down and transformed into soil. It occurs through 
+weathering — the breakdown of rocks into smaller particles — followed by mixing with organic matter. 
+Types of Weathering 
+1. Physical (Mechanical) Weathering  
+o Breakdown of rocks by physical forces without changing their chemical composition. 
+o Causes: temperature changes (expansion/contraction), frost action, action of wind, rain, and 
+moving water. 
+2. Chemical Weathering  
+o Breakdown of rocks through chemical reactions that change their composition. 
+o Caused by water, oxygen, and carbon dioxide reacting with minerals in the rock (e.g., oxidation, 
+hydrolysis). 
+3. Biological Weathering  
+o Breakdown of rocks by the action of living organisms. 
+o Examples: plant roots growing into cracks and splitting rocks, burrowing animals, and acids 
+produced by lichens/microorganisms. 
+Factors Affecting Soil Formation 
+• Parent rock/material — the type of rock determines the mineral content of the resulting soil. 
+• Climate — temperature and rainfall affect the rate of weathering. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+• Living organisms — plants and animals contribute organic matter and aid breakdown. 
+20 
+• Topography (relief) — slope of the land affects erosion and water accumulation. 
+• Time — soil formation takes a very long time (hundreds to thousands of years). 
+ROCK TYPES 
+All soils are formed from rocks. There are three main types of rocks: 
+a) Igneous Rocks 
+• Formed when molten magma or lava cools and solidifies. 
+• Formed either below the earth's surface (intrusive, e.g., granite) or on the surface after a volcanic eruption 
+(extrusive, e.g., basalt). 
+• Usually hard, crystalline, and dense. 
+• Considered the "parent" or original rocks from which other rock types are formed. 
+b) Sedimentary Rocks 
+• Formed from the accumulation and compression (compaction) of sediments — small particles of rocks, 
+minerals, and organic material — over time, usually under water. 
+• Often formed in layers (strata). 
+• Examples: sandstone, limestone, shale. 
+• Often contain fossils. 
+c) Metamorphic Rocks 
+• Formed when existing rocks (igneous, sedimentary, or even other metamorphic rocks) are changed by 
+intense heat and pressure underground, without melting completely. 
+• Examples: marble (from limestone), slate (from shale), quartzite (from sandstone). 
+• Usually harder and more compact than the original rock. 
+Characteristics of Rocks 
+Rocks differ in properties depending on their type and formation. Key characteristics include: 
+1) Hardness: how resistant the rock is to scratching or breaking (e.g., granite is very hard; shale is soft and 
+crumbly). 
+2) Colour: varies with mineral content (e.g., granite is often grey/pink; basalt is dark/black). 
+3) Texture: can be coarse-grained, fine-grained, or crystalline, depending on how the rock formed (e.g., slow
+cooled igneous rocks have larger crystals than fast-cooled ones). 
+4) Porosity: the ability of the rock to hold water/air in tiny spaces (e.g., sandstone is more porous than 
+granite). 
+5) Permeability: how easily water can pass through the rock. 
+6) Density/Weight: how heavy the rock is for its size, related to how tightly its particles are packed. 
+7) Layering (Stratification): sedimentary rocks often show visible layers; igneous and metamorphic rocks 
+usually do not. 
+8) Presence of fossils: mainly found in sedimentary rocks, rarely in igneous or metamorphic rocks (since 
+heat/pressure or melting destroys fossils). 
+9) Crystal structure: igneous and metamorphic rocks often show visible crystals; sedimentary rocks are 
+usually made of cemented particles/grains. 
+Evaluation Questions 
+Objective Questions 
+Choose the correct answer. 
+1. 
+Soil is the ______ layer of the earth where plants grow. 
+A. hard 
+B. upper 
+C. inner 
+D. rocky 
+2. 
+Which of these is a major component of soil? 
+A. Plastic 
+B. Glass 
+C. Water 
+D. Metal 
+3. 
+Which type of weathering involves changes caused by living organisms? 
+A. Physical 
+B. Chemical 
+C. Biological 
+D. Mechanical 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+4. 
+21 
+Which of these is a type of rock? 
+A. Igneous 
+B. Sandy 
+C. Clay 
+D. Loamy 
+5. 
+Metamorphic rocks are formed from existing rocks by ______. 
+A. heating and pressure 
+B. rainfall only 
+C. planting 
+D. erosion only 
+6. 
+Fossils are commonly found in ______ rocks. 
+A. igneous 
+B. sedimentary 
+C. metamorphic 
+D. volcanic 
+7. Which of the following is NOT a component of soil? 
+A. Water 
+B. Air 
+C. Plastic 
+D. Organic matter 
+8. Decomposed plant and animal remains in the soil form 
+A. Humus 
+B. Sand 
+C. Clay 
+D. Silt 
+9. Rocks formed from the cooling and solidification of molten magma are called 
+A. Sedimentary rocks 
+B. Igneous rocks 
+C. Metamorphic rocks 
+D. Organic rocks 
+10. Rocks formed by the deposition and compaction of sediments are called 
+A. Igneous rocks 
+B. Sedimentary rocks 
+C. Metamorphic rocks 
+D. Mineral rocks 
+Theory Questions 
+1. Name the three main types of rocks and give one example of each.  
+2. State three characteristics used to identify rocks.  
+3. Why are fossils commonly found in sedimentary rocks? 
+Week 3 
+SOIL SCIENCE II: FERTILITY & CONSERVATION, AND LAND TENURE SYSTEMS 
+SOIL FERTILITY 
+What is Soil Fertility? 
+Soil fertility is the ability of soil to supply adequate nutrients, water, and air in the right proportion to support 
+healthy plant growth. A fertile soil gives good crop yield. 
+Plant Nutrients: Macronutrients vs Micronutrients 
+Plants need certain chemical elements (nutrients) from the soil to grow well. These are grouped into 
+macronutrients and micronutrients based on the quantity needed — not their importance (both groups are 
+essential). 
+a) Macronutrients 
+Needed in large quantities by plants. 
+Nutrient Symbol 
+Major Function 
+Nitrogen 
+N 
+Leaf/stem growth, chlorophyll formation 
+Deficiency Sign 
+Yellowing of leaves (chlorosis), stunted 
+growth 
+Phosphorus P 
+Root development, flowering, fruiting 
+Poor root growth, purplish leaves 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+22 
+Nutrient Symbol 
+Major Function 
+Deficiency Sign 
+Potassium K 
+Disease resistance, fruit quality, water 
+regulation 
+Scorched/brown leaf edges 
+Calcium 
+Ca 
+Cell wall structure, root development 
+Magnesium Mg 
+Poor growth of young shoots and roots 
+Component of chlorophyll (photosynthesis) 
+Sulphur 
+S 
+Protein formation 
+Yellowing between leaf veins 
+General yellowing, similar to nitrogen 
+deficiency 
+Memory tip: N-P-K are the "Big 3" most talked about in fertilizers, while Ca, Mg, and S are called secondary 
+macronutrients. 
+b) Micronutrients (Trace Elements) 
+Needed in very small (trace) quantities, but still essential. 
+Nutrient Symbol 
+Function 
+Iron 
+Fe 
+Chlorophyll formation 
+Zinc 
+Zn 
+Manganese Mn 
+Enzyme activity, growth 
+Photosynthesis, enzyme activity 
+Boron 
+B 
+Flower and fruit development 
+Copper 
+Cu 
+Molybdenum Mo 
+Enzyme activity, reproduction 
+Nitrogen fixation and use 
+Chlorine 
+Cl 
+Osmosis and ionic balance 
+Key difference: Macronutrients are needed in large amounts (measured in kg/hectare), while micronutrients are 
+needed in tiny/trace amounts (measured in grams), but a deficiency in either can harm plant growth. 
+Methods of Soil Fertility Maintenance 
+These are practices used to restore or improve the nutrient content of soil: 
+1. Use of Organic Manure — application of animal dung, compost, or plant residue to add organic matter 
+and nutrients. 
+2. Use of Inorganic (Chemical) Fertilizers — e.g., NPK, urea; supply specific nutrients quickly in measured 
+amounts. 
+3. Crop Rotation — growing different crops (especially alternating legumes with non-legumes) on the same 
+land in successive seasons to balance nutrient use and replenish soil nitrogen. 
+4. Planting Leguminous Crops — legumes (e.g., beans, groundnut) have root nodules with bacteria that fix 
+nitrogen from the air into the soil. 
+5. Mulching — covering the soil surface with materials (straw, leaves) which decompose and add organic 
+matter while also conserving moisture. 
+6. Bush Fallowing — leaving land uncultivated for a period to allow natural vegetation to grow back and 
+restore soil fertility. 
+7. Liming — adding lime to acidic soils to correct pH and improve nutrient availability. 
+8. Green Manuring — growing plants (like legumes) and ploughing them into the soil while still green to 
+decompose and enrich it. 
+Methods of Soil Conservation 
+Soil conservation refers to practices that protect soil from erosion and degradation, preserving it for future use. 
+1. Contour Ploughing/Farming — ploughing and planting along the contour (across the slope, not up and 
+down) to reduce water runoff and erosion on hilly land. 
+2. Terracing — creating step-like flat platforms on slopes to reduce the speed of water flow and control 
+erosion. 
+3. Cover Cropping — planting crops that cover the soil surface to protect it from the direct impact of rain 
+and wind. 
+4. Mulching — also helps reduce erosion by protecting the soil surface (dual benefit: fertility + conservation). 
+5. Afforestation/Reforestation — planting trees to bind the soil with roots and act as windbreaks, reducing 
+wind and water erosion. 
+6. Strip Cropping — planting crops in alternating strips (e.g., a strip of a cover crop between strips of a row 
+crop) to reduce erosion. 
+7. Avoiding Overgrazing and Bush Burning — protects vegetation cover that holds soil in place. 
+8. Building Wind Breaks — planting rows of trees/shrubs to reduce wind speed and prevent wind erosion. 
+ FIRST TERM                   
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+ 2024/2025 
+23 
+Note: Some practices (like mulching and cover cropping) serve both fertility maintenance and conservation 
+purposes. 
+LAND TENURE SYSTEMS IN NIGERIA 
+Meaning of Land Tenure 
+Land tenure refers to the system or rules governing how land is owned, held, used, and transferred within a 
+community or country — that is, the rights individuals or groups have over land. 
+Types of Land Tenure Systems in Nigeria 
+a) Communal Land Tenure 
+i. 
+ii. 
+iii. 
+Land is owned collectively by the whole community, clan, or village, usually managed/held in trust by a 
+traditional ruler, chief, or family head on behalf of everyone. 
+Individual members are given the right to use portions of the land but do not "own" it outright. 
+Common in traditional/rural Nigerian society. 
+b) Inheritance (Family Land Tenure) 
+I. 
+II. 
+III. 
+Land is passed down from generation to generation within a family, usually from father to children. 
+The land remains family property, and individual family members may only have user rights, not full 
+ownership rights to sell it independently. 
+Can sometimes lead to disputes when family land is shared among many descendants (land fragmentation). 
+c) Leasehold Tenure 
+I. 
+II. 
+III. 
+A landowner (the lessor) grants another person (the lessee) the right to use the land for an agreed period of 
+time in exchange for payment (rent). 
+The lease has a fixed duration (e.g., 25, 50, or 99 years), after which the land reverts to the owner unless 
+renewed. 
+Common in urban areas and for large-scale commercial/agricultural investments. 
+d) Land Use Act of 1978 
+A law enacted by the Nigerian government in 1978 to unify and reform land ownership across the 
+country. 
+Key provisions:  
+1. All land in each state is vested in the Governor of that state, who holds it in trust for the people. 
+2. Individuals no longer "own" land outright but are granted a Certificate of Occupancy (C of O) 
+which gives the right to use the land for a specified period (usually up to 99 years). 
+3. Land is classified into urban land (controlled by the state Governor) and rural land (controlled 
+by Local Governments). 
+4. Aimed to make land more accessible, reduce speculation, and resolve conflicts arising from 
+multiple traditional land tenure systems. 
+Problems Associated with Land Tenure Systems 
+• Land fragmentation (family land divided into very small, less productive plots) 
+• Insecurity of tenure (fear of losing land discourages long-term investment/improvement) 
+• Land disputes and litigation among families/communities 
+• Difficulty accessing land for large-scale mechanized farming 
+• Bureaucratic delays in obtaining Certificates of Occupancy. 
+Evaluation Questions 
+A. Objective Questions 
+Choose the correct answer. 
+1. Nutrients required by plants in large quantities are called 
+A. Micronutrients 
+B. Macronutrients 
+C. Trace elements 
+D. Vitamins 
+2. Which of the following is a micronutrient? 
+A. Nitrogen 
+B. Phosphorus 
+C. Zinc 
+D. Potassium 
+3. Which of the following is a macronutrient? 
+A. Iron 
+B. Boron 
+C. Nitrogen 
+D. Manganese 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+24 
+4. One method of maintaining soil fertility is 
+A. Bush burning 
+B. Crop rotation 
+C. Overgrazing 
+D. Deforestation 
+5. The soil conservation method that involves planting crops along the contour of a slope is called 
+A. Contour ploughing 
+B. Mulching 
+C. Bush fallowing 
+D. Shifting cultivation 
+6. The land tenure system where land is owned by the whole community is called 
+A. Leasehold 
+B. Communal land tenure 
+C. Inheritance 
+D. Rental system 
+7. Land acquired through leasehold is 
+A. Owned permanently 
+B. Rented for a specific period of time 
+C. Inherited from ancestors 
+D. Owned by government only 
+8. The Land Use Act was enacted in Nigeria in the year 
+A. 1976 
+B. 1978 
+C. 1980 
+D. 1990 
+9. Under the Land Use Act, land in each state of Nigeria is vested in the 
+A. Federal Government 
+B. State Governor 
+C. Local farmers 
+D. Village heads 
+10. The land tenure system in which land passes from parents to children is called 
+A. Leasehold 
+B. Inheritance 
+C. Communal ownership 
+D. Purchase 
+Theory Questions 
+1. Differentiate between macronutrients and micronutrients.  
+2. State four ways of maintaining soil fertility.  
+3. What is land tenure? Name four land tenure systems.  
+4. State two provisions of the Land Use Act of 1978.  
+Week 4 
+FOREST RESOURCES AND USES 
+Forest Resources refer to all the valuable materials and benefits that can be obtained from the forest. These include 
+timber (wood), wildlife, and various non-timber plant products. 
+Uses of Forest Resources: 
+1. Timber for Construction and Furniture: Hardwood and softwood are used for building houses, making 
+roofs, doors, and manufacturing furniture (chairs, tables, beds). 
+2. Paper and Pulp Industry: Wood pulp is the primary raw material for making paper, cardboard, and 
+newsprint. 
+3. Fuelwood and Charcoal: In many rural areas, forest wood is the primary source of energy for cooking and 
+heating. 
+4. Food and Nutrition: Forests provide fruits, nuts, edible mushrooms, spices, and bushmeat (wildlife). 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+25 
+5. Medicinal Uses: Many forest trees and herbs are used to make traditional and modern herbal medicines 
+(e.g., Neem tree/Dongoyaro). 
+6. Industrial Raw Materials: Forests provide raw materials like rubber, resin, gum, tannin (for making 
+leather), and fibers for various industries. 
+7. Tourism and Recreation: Forest reserves and national parks attract tourists for wildlife viewing and 
+camping, generating income. 
+ENVIRONMENTAL EFFECTS OF FORESTS, DEFORESTATION, AND PROTECTION Environmental 
+Effects of Forests (Benefits) 
+Forests play a crucial role in maintaining a healthy environment: 
+• Soil Conservation: Tree roots hold the soil together, preventing soil erosion caused by wind and water. 
+• Water Cycle Regulation: Forests help in the absorption of rainwater into the ground (recharging 
+underground water) and release moisture back into the atmosphere through transpiration, which encourages 
+rainfall. 
+• Windbreaks: Trees act as barriers that reduce the speed of strong winds, protecting farm crops and 
+buildings from wind damage. 
+• Air Purification & Climate Control: Trees absorb Carbon(IV)Oxide (𝐶𝑂2) and release Oxygen (𝑂2). 
+They act as "carbon sinks," helping to reduce Global Warming and climate change. 
+• Wildlife Habitat: Forests provide a natural home (habitat) for wild animals, insects, and birds, promoting 
+biodiversity. 
+• Soil Fertility: Fallen leaves and dead animals decay to form humus, which enriches the soil with nutrients. 
+DEFORESTATION  
+Deforestation is the indiscriminate cutting down of forest trees without replanting them. 
+Causes of Deforestation: 
+1. Expansion of Farmland: Farmers clear large forest areas for agriculture. 
+2. Bush Burning: Careless burning of bushes during farming destroys young trees and seeds. 
+3. Illegal Logging: Cutting trees for timber without government permission. 
+4. Urbanization and Industrialization: Clearing forests to build roads, houses, and factories. 
+5. Overgrazing: Allowing too many cattle to eat young forest shoots prevents forest regeneration. 
+HARMFUL EFFECTS OF DEFORESTATION 
+1. Severe Soil Erosion: Topsoil is washed away by rain, leaving the land barren. 
+2. Desertification: Fertile land gradually turns into a desert. 
+3. Loss of Wildlife: Animals lose their habitats, leading to extinction. 
+4. Drought and Irregular Rainfall: The local climate becomes hotter and drier. 
+5. Flooding: Without trees to absorb excess water, rainwater rushes into rivers, causing them to overflow. 
+FOREST PROTECTION AND CONSERVATION 
+To protect our forests, the following measures must be taken: 
+1. Afforestation: Planting trees in areas that previously had no forest cover. 
+2. Reforestation: Replanting trees in areas where they have been cut down (replacing harvested trees). 
+3. Selective Exploration: Cutting only mature and diseased trees while leaving young and healthy ones to 
+grow. 
+4. The Taungya System: Allowing peasant farmers to grow food crops among young forest trees until the 
+trees grow tall enough to shade the crops. 
+5. Government Legislation: Enacting and enforcing strict laws against illegal logging and bush burning. 
+6. Creation of Forest Reserves and National Parks: Protecting specific areas where human activities like 
+logging and hunting are strictly prohibited. 
+ROLES OF GOVERNMENT AND NGOS IN AGRICULTURAL DEVELOPMENT 
+Agricultural development requires massive support to ensure food security and improve the standard of living for 
+farmers. 
+A. Role of the Government 
+The government plays the most significant role through the Ministry of Agriculture: 
+1. Formulation of Agricultural Policies: The government creates programs like the Agricultural 
+Development Programmes (ADPs) to assist rural farmers and increase food production. 
+2. Provision of Extension Services: The government employs Extension Agents who travel to rural areas to 
+teach farmers modern and improved farming techniques. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+26 
+3. Subsidized Inputs: The government provides agricultural inputs (like fertilizers, improved seeds, and 
+tractors) at a reduced (subsidized) cost to make them affordable for poor farmers. 
+4. Establishment of Research Institutes: Institutions like the International Institute of Tropical 
+Agriculture (IITA), Cocoa Research Institute of Nigeria (CRIN), and National Root Crops Research 
+Institute (NRCRI) are funded to develop high-yielding, disease-resistant crop varieties. 
+5. Provision of Infrastructure: Building rural roads, electricity, and storage facilities (silos) so farmers can 
+easily transport and store their produce without spoilage. 
+6. Agricultural Quarantine Services: Inspecting imported plants and animals at the borders to prevent the 
+entry of foreign pests and diseases into the country. 
+B. Role of Non-Governmental Organizations (NGOs) 
+NGOs are non-profit, independent organizations that support agriculture, often focusing on rural development and 
+poverty alleviation. Examples include the Bill & Melinda Gates Foundation, FAO (Food and Agriculture 
+Organization - UN), and various local rural support groups. 
+1. Provision of Funds/Grants: NGOs provide micro-credit loans and grants to small-scale farmers to help 
+them buy equipment and seeds. 
+2. Training and Capacity Building: They organize workshops to train farmers on sustainable farming, post
+harvest handling, and animal husbandry. 
+3. Provision of Improved Inputs: NGOs often distribute free or highly subsidized drought-resistant seeds 
+and modern farming tools to rural farmers. 
+4. Advocacy and Awareness: They create awareness on the effects of climate change and educate farmers on 
+environmentally friendly agricultural practices (e.g., organic farming). 
+5. Poverty Alleviation Programs: They implement programs specifically designed to empower women and 
+youth in agriculture, providing them with livestock or processing equipment. 
+Evaluation Questions: 
+1. A forest is best described as 
+A. A large area covered with trees and other vegetation 
+B. A small garden 
+C. A desert area 
+D. A water body 
+2. Which of the following is a use of forest resources? 
+A. Timber production 
+B. Soil erosion 
+C. Flooding 
+D. Desertification 
+3. Deforestation refers to 
+A. Planting of trees 
+B. Clearing of forest without replanting 
+C. Conservation of forest 
+D. Irrigation of forest 
+4. One environmental effect of deforestation is 
+A. Increased rainfall 
+B. Soil erosion 
+C. Improved soil fertility 
+D. Increased wildlife 
+5. Forests help to purify the air by absorbing 
+A. Oxygen 
+B. Carbon dioxide 
+C. Nitrogen 
+D. Hydrogen 
+6. A method of protecting the forest is 
+A. Bush burning 
+B. Afforestation 
+C. Indiscriminate felling of trees 
+D. Overgrazing 
+7. Afforestation means 
+A. Cutting down of trees 
+B. Planting of trees in an area with no forest 
+C. Burning of forest 
+D. Clearing land for farming 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+27 
+8. Which government agency/ministry is primarily responsible for agricultural research and extension services in 
+Nigeria? 
+A. Ministry of Agriculture 
+B. Ministry of Education 
+C. Ministry of Health 
+D. Ministry of Works 
+9. Non-Governmental Organizations (NGOs) support agricultural development mainly through 
+A. Taxation 
+B. Provision of funds, training and technical support 
+C. Law enforcement 
+D. Rent collection 
+10. The re-planting of trees in a previously deforested area is called 
+A. Deforestation 
+B. Reafforestation 
+C. Urbanization 
+D. Erosion 
+Theory Questions: 
+1. State four environmental benefits of forests. 
+2. Define Deforestation and list three of its harmful effects on the environment. 
+3. Differentiate between Afforestation and Reforestation. 
+Week 5 
+CULTURAL PRACTICES 
+Cultural Practices in agriculture refer to all the physical operations and management activities carried out on the 
+farm from the time the land is prepared up to the harvesting and storage of the crops. 
+These practices are divided into different stages based on the crop's growth cycle: 
+1. Pre-planting operations: Done before seeds or seedlings are put in the soil. 
+2. Planting operations: The actual sowing of seeds or transplanting of seedlings. 
+3. Post-planting operations: Maintenance activities (e.g., weeding, thinning, fertilizer application, pest 
+control). 
+4. Harvesting and Post-harvest operations: Gathering the mature crops, processing, and storing them. 
+PRE-PLANTING ACTIVITIES 
+Pre-planting operations are the very first steps taken in crop production to ensure the soil is in the perfect condition 
+for seed germination and root growth. 
+1. Site Selection 
+This is the process of choosing the most suitable land for a specific agricultural enterprise. A farmer must consider 
+several factors: 
+• Topography: The land should be relatively flat or gently sloping to prevent severe soil erosion and make 
+the use of tractors easier. 
+• Soil Type and Fertility: The soil must have the right texture, structure, and nutrients for the specific crop 
+(e.g., loamy soil for most crops, sandy-loam for groundnuts). 
+• Accessibility: The site must be accessible by good road networks for transporting inputs (fertilizers) and 
+harvested produce. 
+• Water Availability: Proximity to a river or underground water is crucial for irrigation, especially during 
+the dry season. 
+• Security: The land should be safe from thieves and destructive wild animals. 
+2. Land Clearing 
+This involves the removal of existing vegetation (trees, shrubs, grasses, and stumps) from the selected site. 
+• Manual Clearing: Using simple hand tools (cutlasses, axes) to slash and burn or uproot vegetation. 
+Common among peasant farmers. 
+• Mechanical Clearing: Using heavy machinery like bulldozers and tractor-mounted tree pushers to clear 
+large hectares of land quickly. 
+3. Tillage (Soil Preparation) 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+28 
+Tillage is the mechanical manipulation of the soil to prepare a fine seedbed for planting. It is divided into two main 
+stages: 
+A. Ploughing (Primary Tillage): 
+• This is the first operation in soil preparation. 
+• Purpose: It involves cutting, lifting, and turning the soil upside down. It buries weeds and crop residues 
+deep into the soil where they decay and add nutrients (humus). It also aerates the soil. 
+B. Harrowing (Secondary Tillage): 
+• This is done after ploughing. 
+• Purpose: Ploughing leaves large lumps of soil called clods. Harrowing breaks these large clods into 
+smaller, finer particles to create a smooth, level seedbed. It also uproots any remaining weeds and mixes 
+applied fertilizers into the soil. 
+C. Ridging, Heaping, or Bed Making: 
+• This is the final soil shaping operation before planting. 
+• Ridging: Gathering soil into long, continuous mounds (ridges). Ideal for tuber crops like yam and cassava. 
+• Heaping: Gathering soil into separate, isolated mounds. 
+• Purpose: Ridging and heaping improve soil drainage, prevent waterlogging, control erosion, make 
+weeding easier, and allow roots and tubers to expand easily. 
+TOOLS AND IMPLEMENTS USED FOR PRE-PLANTING 
+In Agricultural Science exams, it is crucial to know the difference between Tools and Implements: 
+• Simple Farm Tools: Hand-held, manually operated, and powered by human energy (mostly used by small
+scale farmers). 
+• Farm Implements: Heavy equipment usually pulled by draft animals or attached to a tractor (mostly used 
+by large-scale commercial farmers). 
+Simple Farm Tools (Human-Powered) 
+1. Cutlass: Used for slashing grasses, cutting small branches, and general clearing. 
+2. Hoe: Used for digging, uprooting small stumps, making heaps, and ridging. 
+3. Axe: Used for felling (cutting down) large trees and splitting firewood. 
+4. Pickaxe: Used for digging hard, compacted soil and uprooting tough tree stumps. 
+5. Spade and Shovel: Spades are used for lifting and turning soil, while shovels (which have a concave 
+blade) are used for lifting and spreading loose materials like manure or gravel. 
+6. Rake: Used for leveling the soil, breaking small clods, and gathering debris after harrowing. 
+Farm Implements (Machine/Animal-Powered) 
+1. The Plough (Primary Tillage Implement): Attached to a tractor or pulled by animals to turn the soil. 
+o Types: Disc plough (best for hard, dry, or stony soils), Mouldboard plough (best for soft soils). 
+2. The Harrow (Secondary Tillage Implement): Attached to a tractor to break soil clods and level the 
+ground. 
+o Types: Disc harrow, Spike-tooth harrow, Spring-tine harrow. 
+3. The Ridger: An implement drawn by a tractor to make ridges for planting. 
+o Types: Disc ridger, Mouldboard ridger. 
+4. Bulldozer / Tree Pusher: Heavy tractor implements used for large-scale clearing of forests and uprooting 
+massive tree stumps. 
+Evaluation Questions: 
+1. Cultural practices in agriculture refer to 
+A. Traditional festivals 
+B. Farming operations carried out to ensure good crop growth 
+C. Religious activities 
+D. Marketing activities 
+2. The first step in pre-planting operations is usually 
+A. Planting 
+B. Site selection 
+C. Harvesting 
+D. Weeding 
+3. The removal of unwanted trees, shrubs and grasses from a piece of land is called 
+A. Tillage 
+B. Clearing 
+C. Mulching 
+D. Thinning 
+4. The tillage operation that involves turning over the topsoil is called 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+29 
+A. Harrowing 
+B. Ploughing 
+C. Ridging 
+D. Mulching 
+5. Breaking down large clods of soil into finer particles after ploughing is called 
+A. Harrowing 
+B. Ridging 
+C. Clearing 
+D. Weeding 
+6. Making raised beds/mounds of soil for planting is called 
+A. Ploughing 
+B. Ridging 
+C. Harrowing 
+D. Harvesting 
+7. Which of the following is a tillage implement? 
+A. Cutlass 
+B. Plough 
+C. Sickle 
+D. Wheelbarrow 
+8. A tool used for clearing land manually is a 
+A. Cutlass/machete 
+B. Planter 
+C. Sprayer 
+D. Harvester 
+9. A tractor-drawn implement used for breaking up already-ploughed soil is the 
+A. Disc harrow 
+B. Hoe 
+C. Cutlass 
+D. Axe 
+10. The main purpose of tillage is to 
+A. Compact the soil 
+B. Loosen the soil for proper root development 
+C. Remove soil nutrients 
+D. Increase weed growth 
+Theory Questions: 
+1. Define Cultural Practices in agriculture. 
+2. State three factors a farmer must consider during Site Selection. 
+3. Differentiate between Ploughing and Harrowing. 
+Week 6 
+Crop Management Fieldwork 
+1. Planting Operations 
+This stage establishes the foundation for crop yield and health. Poor planting practices can lead to poor germination, 
+weak stands, and reduced overall productivity. 
+• Seed Selection: 
+o Principles: Choosing seeds or propagules (like cassava stems) that are high-yielding, disease
+resistant, and adapted to the local climate and soil. 
+o Field Practice: Ensure seeds have a high germination rate, vigor, and are free from pests or fungal 
+infections. For vegetative crops like cassava, select mature, healthy stems (usually 8–12 months 
+old) with prominent nodes and no signs of disease. 
+• Planting Depth: 
+o Principles: Depth affects germination and emergence. Small seeds require shallow planting, while 
+larger seeds or tubers need deeper placement. 
+o Field Practice: Planting too deep can cause seeds to rot or exhaust their energy before reaching 
+the surface. Planting too shallow exposes them to drying out or bird predation. Generally, the 
+planting depth should be 1.5 to 2 times the diameter of the seed. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+• Intra-row and Inter-row Spacing: 
+30 
+o Principles: Intra-row (within the row) and inter-row (between rows) spacing dictate plant 
+population density and competition for light, water, and nutrients. 
+o Field Practice: Proper spacing allows for adequate canopy cover, reduces disease incidence by 
+improving airflow, and provides room for weeding or mechanized operations. (e.g., Maize is often 
+spaced at 75cm inter-row and 25cm intra-row). 
+2. Post-planting Operations 
+These practices are designed to maintain optimal growing conditions, minimize stress, and maximize the crop's 
+genetic yield potential. 
+• Thinning and Supplying (Gap-Filling): 
+o Thinning: Removing excess seedlings from a hill or row to prevent overcrowding and ensure only 
+the strongest plants compete for resources. This is typically done 1–2 weeks after germination. 
+o Supplying: Replanting seeds or seedlings in spots where germination failed. This should be done 
+as early as possible (within the first week or two) to ensure the supplied plants mature uniformly 
+with the rest of the crop. 
+• Weeding: 
+o Principles: Weeds compete fiercely with crops for water, nutrients, and sunlight, and can harbor 
+pests and diseases. 
+o Field Practice: Critical periods for weed control usually occur in the first 4–6 weeks after 
+planting. Weeding can be manual (hoeing), mechanical (tractor-drawn cultivators), or chemical 
+(herbicides). 
+• Mulching: 
+o Principles: Applying a layer of organic (straw, leaves) or synthetic (plastic) material over the soil. 
+o Field Practice: Mulch conserves soil moisture, suppresses weed growth, regulates soil 
+temperature, and, if organic, adds nutrients to the soil as it decomposes. It is especially vital in arid 
+regions or for high-value vegetable crops. 
+• Fertilizer Application: 
+o Principles: Supplying essential macro- and micronutrients (N, P, K) that the soil lacks. 
+o Field Practice: Split application is often best. Basal application (at planting) usually focuses on 
+Phosphorus and Potassium for root development, while top-dressing (later in the season) focuses 
+on Nitrogen for vegetative growth. Placement (banding or ring application) is more efficient than 
+broadcasting. 
+3. Harvesting, Processing, and Storage 
+This final phase determines the economic value of the crop and minimizes post-harvest losses. 
+• Harvesting: 
+o Principles: Harvesting must be timed perfectly based on crop maturity (physiological vs. 
+commercial maturity). 
+o Field Practice: Use clean, sharp tools to prevent damage to the crop, which can invite fungal 
+infections or rot. For root and tuber crops, care must be taken to avoid bruising the skin during 
+extraction. 
+• Processing (Focus: Cassava): 
+o Principles: Cassava roots deteriorate rapidly (within 24–48 hours) after harvest. Processing 
+extends shelf life, adds economic value, and removes naturally occurring toxic cyanogenic 
+glucosides. 
+o Field Practice: Standard cassava processing into Garri, Fufu, or Cassava Flour involves: 
+1. Peeling and Washing: Removing the outer skin and soil. 
+2. Grating: Rupturing the plant cells to begin the breakdown of cyanide. 
+3. Fermentation & Pressing: Allowing the grated mash to ferment (improving flavor and 
+detoxifying) and pressing it to remove excess water and hydrocyanic acid. 
+4. Drying & Milling: Sun-drying or using mechanical dryers, followed by milling and 
+sieving to achieve a fine texture. 
+• Storage: 
+o Principles: Protecting the harvested crop from moisture, pests (weevils, rodents), and mold (like 
+aflatoxin-producing fungi). 
+o Field Practice: Grains must be dried to a safe moisture content (usually around 12-14%) before 
+being stored in hermetic bags, silos, or treated cribs. Processed cassava products must be stored in 
+airtight, moisture-proof packaging to prevent spoilage. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+31 
+Evaluation Questions 
+A. Objective Questions 
+Choose the correct answer. 
+1. Good seed selection helps to ensure good ______. 
+A. erosion 
+B. germination 
+C. storage 
+D. harvesting  
+2. Cassava is commonly planted using healthy ______. 
+A. leaves 
+B. roots 
+C. stems 
+D. flowers  
+3. Small seeds should generally be planted ______. 
+A. deeply 
+B. shallowly 
+C. above the soil 
+D. on leaves  
+4. The distance between plants within a row is called ______ spacing. 
+A. inter-row 
+B. intra-row 
+C. field 
+D. border  
+5. Removing excess seedlings is called ______. 
+A. supplying 
+B. thinning 
+C. mulching 
+D. harvesting  
+6. Replanting where seeds failed to germinate is called ______. 
+A. thinning 
+B. supplying 
+C. pruning 
+D. grading  
+7. Weeds compete with crops for ______. 
+A. water and nutrients 
+B. seeds only 
+C. tools 
+D. farm buildings  
+8. Mulching helps to conserve soil ______. 
+A. moisture 
+B. stones 
+C. pests 
+D. weeds  
+9. Which nutrient mainly promotes vegetative growth? 
+A. Nitrogen 
+B. Calcium 
+C. Zinc 
+D. Boron  
+10. Cassava roots should be processed quickly because they ______. 
+A. grow rapidly 
+B. deteriorate quickly 
+C. produce seeds 
+D. become sweeter  
+Theory Questions 
+1. State two principles of good seed selection.  
+2. What is plant spacing? State one importance.  
+3. Differentiate between thinning and supplying.  
+4. State three benefits of mulching.  
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+Week 8 
+32 
+ANIMAL FEEDS & FEEDING MANAGEMENT 
+FEED TYPES 
+Animal feeds are broadly classified based on their nutrient composition, fiber content, and moisture levels. 
+Understanding these categories is vital for formulating balanced rations, especially since monogastrics (poultry, 
+pigs) and ruminants (cattle, sheep, goats) digest these feeds differently. 
+• Concentrates: 
+o Characteristics: These feeds are low in fiber and high in energy and/or protein. They are highly 
+digestible and are the primary drivers of rapid growth and high production. 
+o Examples: 
+▪ Energy concentrates: Cereal grains (maize, sorghum, wheat), milling by-products (wheat 
+bran, rice polish). 
+▪ Protein concentrates: Plant-based (soybean meal, groundnut cake, cottonseed cake) and 
+animal-based (fish meal, blood meal). 
+• Roughages (Forages): 
+o Characteristics: High in crude fiber (usually >18%) and lower in digestible energy. They are 
+essential for the proper functioning of the rumen in ruminants and provide bulk to the diet. 
+o Examples: Pasture grasses, legumes (alfalfa, stylosanthes), hay (dried grasses), straw, and stover 
+(crop residues like maize stalks). 
+• Succulents: 
+o Characteristics: Feeds characterized by a high moisture content, making them easily digestible 
+and highly palatable. They are excellent for maintaining hydration and providing easily 
+fermentable carbohydrates. 
+o Examples: Silage (fermented green forage), root crops (sweet potatoes, cassava tubers, carrots), 
+and fresh, lush green forage. 
+• Supplements and Additives: 
+o Characteristics: These are not fed alone but are added in small quantities to correct specific 
+nutrient deficiencies, improve feed efficiency, or prevent disease. 
+o Examples: 
+▪ Mineral supplements: Bone meal, oyster shell (calcium), salt licks, dicalcium phosphate. 
+▪ Vitamin/Amino Acid premixes: Synthetic lysine, methionine, and vitamin complexes. 
+▪ Additives: Probiotics, enzymes, and coccidiostats (for disease prevention). 
+FACTORS TO CONSIDER BEFORE DECIDING ANIMAL FEEDS 
+Feed formulation is not one-size-fits-all. The nutritional requirements of an animal change dynamically based on 
+several biological and economic factors. 
+I. 
+II. 
+III. 
+Age of the Animal: 
+a. 
+Young/Growing Animals: Require highly digestible feeds with high protein levels (e.g., "creep 
+feed" for piglets or "starter mash" for chicks) to support rapid tissue, bone, and muscle 
+development. 
+b. Mature/Adult Animals: Require "maintenance diets" that provide enough energy to maintain 
+body weight and basic metabolic functions without causing obesity. 
+Physiological Status: 
+a. 
+Pregnancy (Gestation): The demand for energy, protein, and specific minerals (like calcium and 
+phosphorus) increases significantly in the last trimester to support fetal growth. 
+b. Lactation: Nursing mothers have the highest nutritional demands. Dairy cows and lactating sows 
+require massive amounts of energy, water, and calcium to produce milk. 
+c. 
+Molting/Recovery: Animals recovering from illness, stress, or molting (poultry shedding 
+feathers) need boosted protein and vitamin levels to regenerate tissues. 
+Purpose of Rearing (Production Goal): 
+a. 
+Meat Production (Broilers, Beef Cattle, Pigs): Diets are heavily skewed toward high energy and 
+high protein to maximize rapid weight gain and muscle (meat) deposition. 
+b. Milk Production (Dairy Cows, Goats): Diets must balance energy with high calcium and high
+quality roughage to sustain milk volume and butterfat content. 
+c. 
+Egg Production (Layers): Layer feeds are specifically fortified with high calcium (up to 3-4%) to 
+ensure strong eggshells, with carefully managed protein to maintain laying rates without making 
+the birds too fat. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+33 
+d. Draft/Work (Horses, Oxen): Require high-energy, high-fiber diets to provide sustained 
+endurance and stamina. 
+3. Feeding Equipment and Tools 
+Proper equipment minimizes feed wastage, prevents contamination, and ensures every animal gets its required share. 
+Poor equipment management can lead to disease outbreaks and financial losses. 
+• Feeders and Troughs: 
+o Types: Linear troughs (wood, metal, or concrete), circular feeders, and specialized creep feeders 
+(which allow young animals to eat while keeping larger mothers out). 
+o Best Practices: Feeders must be designed to prevent animals from stepping into the feed or 
+defecating in it. They should be raised to the height of the animal's shoulder to minimize spillage. 
+• Watering Equipment (Drinkers): 
+o Types: Bell drinkers (common for poultry), nipple drinkers, automatic float-valve troughs, and 
+simple concrete basins. 
+o Best Practices: Water is the most critical nutrient. Drinkers must be cleaned daily to prevent the 
+buildup of biofilm, algae, and pathogens. 
+• Feed Storage Facilities: 
+o Types: Silos (for bulk grains and large-scale feed), metal or plastic feed bins, and bagged storage 
+on wooden pallets. 
+o Best Practices: Feed must be stored in cool, dry, and well-ventilated areas to prevent fungal 
+growth (which causes deadly aflatoxins) and to keep out rodents and weevils. Never store feed 
+directly on a concrete floor; always use pallets to prevent moisture absorption. 
+• Preparation and Weighing Tools: 
+o Types: Digital hanging scales or platform scales (for precise ration weighing), mechanical feed 
+mixers, shovels, scoops, and chaff cutters (for chopping roughage). 
+o Best Practices: Accurate weighing is vital for feed formulation. Guessing feed ratios leads to 
+nutrient imbalances and wasted money. 
+• Hygiene and Maintenance Tools: 
+o Types: Stiff-bristled brushes, scrapers, and high-pressure hoses. 
+o Best Practices: Old, wet feed left in the corners of troughs will quickly mold and sour. Troughs 
+must be scraped and scrubbed regularly to ensure feed palatability and animal health. 
+Evalustion Questions 
+Objectives (choose the correct option): 
+1. Feeds that are rich in nutrients but low in fibre are called ______. 
+A. Roughages 
+B. Concentrates 
+C. Succulents 
+D. Supplements 
+2. Which of the following is a roughage? 
+A. Maize 
+B. Hay 
+C. Bone meal 
+D. Silage 
+3. Silage and cassava tubers are examples of ______. 
+A. Concentrates 
+B. Succulents 
+C. Supplements 
+D. Dry roughages 
+4. Bone meal and oyster shell are fed to animals as ______. 
+A. Concentrates 
+B. Supplements 
+C. Roughages 
+D. Succulents 
+5. A laying hen needs extra ______ in its feed for egg-shell formation. 
+A. Fibre 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+34 
+B. Calcium 
+C. Fat 
+D. Water 
+6. The amount of feed given to an animal in 24 hours is called a ______. 
+A. Diet 
+B. Ration 
+C. Supplement 
+D. Formula 
+7. The equipment used to hold hay off the ground for ruminants is the ______. 
+A. Hay rack 
+B. Water trough 
+C. Feeding tray 
+D. Silo 
+8. The distance between plants within the same row is called ______. 
+A. Inter-row spacing 
+B. Intra-row spacing 
+C. Planting depth 
+D. Seed rate 
+9. The distance between rows of crops is called ______. 
+A. Inter-row spacing 
+B. Intra-row spacing 
+C. Planting depth 
+D. Seed rate 
+10. The removal of excess seedlings to allow proper spacing between plants is called ______. 
+A. Thinning 
+B. Supplying 
+C. Mulching 
+D. Weeding 
+Theory Questions 
+1. (a) Define the following: (i) concentrate (ii) roughage (iii) succulent (iv) supplement. (b) Give one example 
+of each. 
+2. State three factors to consider before choosing feed for farm animals and explain each briefly. 
+Week 9 
+ANIMAL PESTS & DISEASE PRINCIPLES 
+• Pest: Any animal or insect that attacks farm animals, causing injury, irritation, or economic loss (e.g., ticks, 
+lice, tsetse flies, mosquitoes, rodents). 
+• Disease: Any condition that disturbs the normal functioning of an animal's body, shown by 
+signs/symptoms. 
+• Pathogen: A disease-causing micro-organism (bacteria, viruses, fungi, protozoa). 
+• Parasite: An organism that lives on or inside another organism (the host) and harms it. 
+• Vector: An organism that carries and transmits a pathogen from one animal to another (e.g., tick, tsetse fly, 
+mosquito). 
+CONCEPT OF PEST AND DISEASE IN FARM ANIMALS 
+• Pests are visible organisms that attack animals directly — they bite, suck blood, irritate the skin, and 
+destroy hides/feathers. 
+• Diseases are body disorders caused by pathogens, parasites, or poor nutrition. 
+• The link between the two: Many pests act as vectors — e.g., ticks transmit redwater (babesiosis), and 
+tsetse flies transmit trypanosomiasis. So controlling pests also prevents diseases. 
+• General signs of a sick animal (good extra marks): dullness, loss of appetite, weight loss, rough coat, 
+isolation from the group, diarrhoea, fever, pale eyes/gums. 
+CAUSES OF DISEASES IN LIVESTOCK 
+Direct causes of disease include:  
+1. bacteria, 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+35 
+2. viruses,  
+3. parasites,  
+4. fungi,  
+5. nutritional deficiencies,  
+6. chemical poisons  
+Nutritional imbalances can also cause disease.  
+1. Pathogens – bacteria (e.g., anthrax), viruses (e.g., Newcastle disease), fungi (e.g., ringworm), protozoa 
+(e.g., Trypanosoma). 
+2. Parasites – both ecto- and endoparasites. 
+3. Poor nutrition – deficiency diseases from unbalanced rations. 
+4. Poor hygiene & management – dirty, overcrowded pens and contaminated feed/water spread disease. 
+5. Vectors – ticks, mosquitoes, tsetse flies transmit pathogens. 
+6. Poisons/toxins – e.g., aflatoxins in mouldy feed, chemicals. 
+ECTOPARASITES AND ENDOPARASITES 
+NOTE: ECTO = outside, ENDO = inside. Endoparasites live inside the host (e.g., liver fluke, tapeworm), while 
+ectoparasites live on the outside/skin of the host (e.g., ticks, lice, mites)  
+Parasite 
+Type 
+Site in Host 
+Effects on Host 
+Specific Control 
+Ticks 
+Ecto Skin (ears, 
+neck, under tail) 
+Suck blood → anaemia; damage hides; 
+irritation; transmit diseases (e.g., 
+redwater) 
+Lice 
+Ecto Skin, hair, 
+feathers 
+Dipping/spraying with acaricides, hand
+picking, rotational grazing 
+Irritation & restlessness; hair/feather loss; 
+anaemia; poor growth 
+Tapeworms 
+Endo Intestine 
+Dusting/spraying with insecticides, 
+good hygiene 
+Absorb digested food → weight 
+loss/malnutrition, weakness; segments 
+seen in faeces 
+Liver flukes 
+Endo Liver & bile 
+ducts 
+Regular deworming, meat inspection, 
+thorough cooking of meat 
+Cause chronic inflammation of the liver 
+and bile duct ("liver rot"); anaemia; weight 
+loss; swelling under the jaw ("bottle jaw") 
+Exam pairs to memorize:  
+Snail → liver fluke;  
+Undercooked beef/pork → tapeworm in humans;  
+Tick → redwater. 
+General Prevention and Control Measures 
+Deworming, drain swampy areas 
+(intermediate host = snail), avoid 
+grazing in wetlands 
+1. Vaccination/immunization of all healthy animals against common diseases  
+2. Quarantine/isolation of sick and newly bought animals  
+3. Regular deworming against internal parasites and dipping/spraying/dusting against external parasites  
+4. Good hygiene & sanitation – clean pens daily; disinfect troughs and drinkers  
+5. Proper feeding – balanced diets to boost immunity  
+6. Control of vectors – clear bushes, drain stagnant water, use nets. 
+7. Proper disposal of faeces and dead animals (deep burial/burning). 
+8. Rotational grazing to break parasite life cycles. 
+9. Meat inspection and thorough cooking of meat to prevent tapeworm  
+Evaluation Questions 
+Objectives: 
+1. An organism that lives on or in another organism and harms it is a ______. 
+A. Vector 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+36 
+B. Parasite 
+C. Pathogen 
+D. Predator 
+2. Which of the following is an ectoparasite? 
+A. Tapeworm 
+B. Liver fluke 
+C. Louse 
+D. Roundworm 
+3. Tapeworms are found in the ______ of the host. 
+A. Liver 
+B. Blood 
+C. Intestine 
+D. Skin 
+4. The intermediate host of the liver fluke is the ______. 
+A. Housefly 
+B. Snail 
+C. Mosquito 
+D. Tick 
+5. Which of the following is NOT a method of controlling ticks? 
+A. Dipping 
+B. Spraying 
+C. Deworming 
+D. Hand-picking 
+6. An organism that transmits a pathogen from one animal to another is a ______. 
+A. Host 
+B. Vector 
+C. Parasite 
+D. Predator 
+7. Chronic inflammation of the liver and bile ducts, commonly known as “liver rot,” is caused by ______. 
+A. Ticks 
+B. Lice 
+C. Liver flukes 
+D. Tapeworms 
+8. Humans can get tapeworm infection by eating ______. 
+A. Well-cooked meat 
+B. Undercooked infected pork or beef 
+C. Washed fruits 
+D. Boiled water 
+9. Which of the following is a general measure for preventing animal diseases? 
+A. Overcrowding pens 
+B. Regular vaccination 
+C. Feeding mouldy feed 
+D. Mixing sick animals with healthy animals 
+10. Anaemia, hide damage, and disease transmission in cattle are effects of ______. 
+A. Ticks 
+B. Tapeworms 
+C. Liver flukes 
+D. Roundworms 
+Theory 
+1. (a) Define: (i) pest (ii) disease (iii) pathogen. (b) Distinguish between ectoparasites and endoparasites, 
+giving two examples of each. 
+2. State four causes of diseases in livestock. 
+3. For tick, louse, tapeworm and liver fluke, state (i) the site in the host and (ii) two effects on the host. 
+4. List five general prevention and control measures for animal pests and diseases. 
+Week 10 
+FUNGAL, BACTERIAL, VIRAL & PROTOZOAN ANIMAL DISEASES  
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+1. FUNGAL DISEASES 
+37 
+Fungi are microscopic organisms that thrive in warm, moist environments. They primarily cause skin and respiratory 
+infections in farm animals. 
+A. Ringworm 
+• Causative Agent: Fungi (Dermatophytes). 
+• Symptoms: 
+o Appearance of circular, scaly, and crusty patches on the skin. 
+o Hair loss (alopecia) around the affected areas. 
+o Intense itching and scratching. 
+• Effects: 
+o Causes severe discomfort and irritation to the animal. 
+o Damages the skin/hide, drastically reducing its commercial value for leather. 
+o Zoonotic: Can easily spread from animals to humans. 
+• Control: 
+o Isolate infected animals immediately. 
+o Apply antifungal ointments or washes (e.g., iodine solutions). 
+o Maintain dry, clean, and well-ventilated housing. 
+B. Aspergillosis (Brooder Pneumonia) 
+• Causative Agent: Aspergillus fungus. 
+• Symptoms: 
+o Gasping for air and difficulty breathing. 
+o Coughing and lethargy. 
+o Loss of appetite. 
+• Effects: 
+o Severe damage to the respiratory system (lungs and air sacs). 
+o Stunted growth and high mortality rates, especially in young chicks. 
+• Control: 
+o Store feed properly in dry places to prevent molding. 
+o Avoid using moldy wood shavings or litter as bedding. 
+o Ensure proper ventilation in the poultry house. 
+2. BACTERIAL DISEASES 
+Bacteria are single-celled organisms that multiply rapidly in the host, producing toxins that cause severe and often 
+fatal infections. 
+A. Anthrax 
+• Transmission: 
+o Animals ingest spores while grazing on contaminated pastures or soil. 
+o Spores can enter through cuts or wounds on the skin. 
+o Inhalation of spores (less common in animals). 
+• Symptoms: 
+o High fever and staggering (loss of coordination). 
+o Difficulty breathing and rapid pulse. 
+o Sudden death followed by the oozing of dark, unclotted blood from natural body openings (nose, 
+mouth, anus, vulva). 
+o Rapid bloating and decomposition of the carcass. 
+B. Mastitis 
+• Transmission: 
+o Bacteria enter the udder through the teat canal. 
+o Spread via milking machines, dirty hands, or contaminated bedding. 
+o Common in dairy cows, sheep, and goats. 
+• Symptoms: 
+o Swollen, red, hard, or painful udder. 
+o Abnormal milk (watery, presence of flakes, clots, pus, or blood). 
+o Fever and loss of appetite in severe cases. 
+o Effect: Drastic reduction in milk yield and economic loss. 
+3. VIRAL & PROTOZOAN DISEASES 
+A. Viral Disease: Newcastle Disease (Poultry) 
+• Transmission: 
+o Highly contagious. Spread through direct contact with infected birds or their droppings. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+38 
+o Contaminated feed, water, equipment, and human clothing. 
+o Airborne transmission over short distances. 
+• Symptoms: 
+o Respiratory distress (coughing, sneezing, gasping). 
+o Nervous signs: Twisted neck (torticollis), paralysis, walking in circles, or trembling. 
+o Greenish, watery diarrhea. 
+o Sudden and massive drop in egg production. 
+B. Protozoan Disease: Trypanosomiasis (Nagana) 
+• Causative Agent: Trypanosoma species (Protozoa). 
+• Transmission: 
+o Transmitted by the bite of the infected Tsetse fly. 
+• Symptoms: 
+o Intermittent (fluctuating) fever. 
+o Severe anemia (pale mucous membranes). 
+o Progressive weight loss, dullness, and swelling of lymph nodes. 
+o Abortion in pregnant animals. 
+C. Protozoan Disease: Coccidiosis 
+• Causative Agent: Eimeria species (Protozoa). 
+• Transmission: 
+o Ingestion of infective oocysts (eggs) found in contaminated droppings, feed, or water. 
+o Thrives in damp, dirty, and overcrowded brooder houses. 
+• Symptoms: 
+o Bloody diarrhea (most common sign). 
+o Ruffled feathers, huddling together, and drooping wings. 
+o Severe weight loss and dehydration. 
+EVALUATION QUESTIONS 
+Section A: Objective Questions (Multiple Choice) 
+1. Ringworm in farm animals is caused by a 
+A. Bacterium 
+B. Fungus 
+C. Virus 
+D. Protozoan 
+2. A common symptom of ringworm is 
+A. Circular, scaly, hairless patches on the skin 
+B. Swollen udder 
+C. Diarrhoea 
+D. Paralysis 
+3. Aspergillosis is a disease of animals caused by a 
+A. Bacterium 
+B. Fungus 
+C. Virus 
+D. Protozoan 
+4. Aspergillosis mainly affects the ______ system of birds. 
+A. Digestive 
+B. Respiratory 
+C. Reproductive 
+D. Nervous 
+5. Anthrax in farm animals is caused by a 
+A. Bacterium 
+B. Virus 
+C. Fungus 
+D. Protozoan 
+6. Anthrax can be transmitted to animals mainly through 
+A. Contaminated soil, feed and water 
+B. Clean water only 
+C. Fresh air only 
+D. Sunlight 
+7. Mastitis is a bacterial disease that mainly affects the 
+A. Udder of lactating animals 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+39 
+B. Eyes 
+C. Legs 
+D. Beak 
+8. Newcastle disease in poultry is caused by a 
+A. Bacterium 
+B. Fungus 
+C. Virus 
+D. Protozoan 
+9. Newcastle disease mainly affects 
+A. Poultry (birds) 
+B. Cattle only 
+C. Fish only 
+D. Goats only 
+10. Trypanosomiasis and coccidiosis are animal diseases caused by 
+A. Bacteria 
+B. Protozoa 
+C. Viruses 
+D. Fungi 
+Theory Questions 
+1. a) State three (3) symptoms of Ringworm in farm animals. b) Outline two (2) effective methods of controlling 
+Aspergillosis in a poultry house. 
+2. a) How is Anthrax transmitted to farm animals? b) Describe the state of an animal that has just died from Anthrax 
+(mention two key post-mortem signs). 
+3. Differentiate between Newcastle Disease and Coccidiosis by stating: 
+i. The type of pathogen (causative agent) for each.  
+ii. One major symptom specific to each disease. 
+ FIRST TERM                   
+ 2024/2025 
+COVENANT UNIVERSITY SECONDARY SCHOOL                   
+BASIC SCIENCE 
+40 
